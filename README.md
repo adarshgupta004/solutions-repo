@@ -236,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/adarshgupta004/solutions-repo/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/adarshgupta004/solutions-repo/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/adarshgupta004/solutions-repo/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/adarshgupta004/solutions-repo/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3826-minimum-partition-score](https://github.com/adarshgupta004/solutions-repo/tree/master/3826-minimum-partition-score) |
 | [3886-sum-of-sortable-integers](https://github.com/adarshgupta004/solutions-repo/tree/master/3886-sum-of-sortable-integers) |
@@ -1143,6 +1144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3524-find-x-value-of-array-i](https://github.com/adarshgupta004/solutions-repo/tree/master/3524-find-x-value-of-array-i) |
 | [3665-twisted-mirror-path-count](https://github.com/adarshgupta004/solutions-repo/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/3693-climbing-stairs-ii) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/adarshgupta004/solutions-repo/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3826-minimum-partition-score](https://github.com/adarshgupta004/solutions-repo/tree/master/3826-minimum-partition-score) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/adarshgupta004/solutions-repo/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Bitmask
