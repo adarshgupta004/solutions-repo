@@ -664,6 +664,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0765-couples-holding-hands](https://github.com/adarshgupta004/solutions-repo/tree/master/0765-couples-holding-hands) |
 | [0778-swim-in-rising-water](https://github.com/adarshgupta004/solutions-repo/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/adarshgupta004/solutions-repo/tree/master/0827-making-a-large-island) |
+| [0886-possible-bipartition](https://github.com/adarshgupta004/solutions-repo/tree/master/0886-possible-bipartition) |
 | [1202-smallest-string-with-swaps](https://github.com/adarshgupta004/solutions-repo/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/adarshgupta004/solutions-repo/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/adarshgupta004/solutions-repo/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -1225,6 +1226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0765-couples-holding-hands](https://github.com/adarshgupta004/solutions-repo/tree/master/0765-couples-holding-hands) |
 | [0778-swim-in-rising-water](https://github.com/adarshgupta004/solutions-repo/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/adarshgupta004/solutions-repo/tree/master/0827-making-a-large-island) |
+| [0886-possible-bipartition](https://github.com/adarshgupta004/solutions-repo/tree/master/0886-possible-bipartition) |
 | [1202-smallest-string-with-swaps](https://github.com/adarshgupta004/solutions-repo/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/adarshgupta004/solutions-repo/tree/master/1254-number-of-closed-islands) |
 | [1992-find-all-groups-of-farmland](https://github.com/adarshgupta004/solutions-repo/tree/master/1992-find-all-groups-of-farmland) |
@@ -1355,6 +1357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0765-couples-holding-hands](https://github.com/adarshgupta004/solutions-repo/tree/master/0765-couples-holding-hands) |
 | [0778-swim-in-rising-water](https://github.com/adarshgupta004/solutions-repo/tree/master/0778-swim-in-rising-water) |
 | [0827-making-a-large-island](https://github.com/adarshgupta004/solutions-repo/tree/master/0827-making-a-large-island) |
+| [0886-possible-bipartition](https://github.com/adarshgupta004/solutions-repo/tree/master/0886-possible-bipartition) |
 | [0994-rotting-oranges](https://github.com/adarshgupta004/solutions-repo/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/adarshgupta004/solutions-repo/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/adarshgupta004/solutions-repo/tree/master/1254-number-of-closed-islands) |
@@ -1473,6 +1476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/adarshgupta004/solutions-repo/tree/master/0743-network-delay-time) |
 | [0753-cracking-the-safe](https://github.com/adarshgupta004/solutions-repo/tree/master/0753-cracking-the-safe) |
 | [0765-couples-holding-hands](https://github.com/adarshgupta004/solutions-repo/tree/master/0765-couples-holding-hands) |
+| [0886-possible-bipartition](https://github.com/adarshgupta004/solutions-repo/tree/master/0886-possible-bipartition) |
 | [0913-cat-and-mouse](https://github.com/adarshgupta004/solutions-repo/tree/master/0913-cat-and-mouse) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/adarshgupta004/solutions-repo/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/adarshgupta004/solutions-repo/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
@@ -1786,4 +1790,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adarshgupta004/solutions-repo/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Graph Coloring
+|  |
+| ------- |
+| [0886-possible-bipartition](https://github.com/adarshgupta004/solutions-repo/tree/master/0886-possible-bipartition) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0886-possible-bipartition](https://github.com/adarshgupta004/solutions-repo/tree/master/0886-possible-bipartition) |
 <!---LeetCode Topics End-->
