@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/adarshgupta004/solutions-repo/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/adarshgupta004/solutions-repo/tree/master/0542-01-matrix) |
 | [0546-remove-boxes](https://github.com/adarshgupta004/solutions-repo/tree/master/0546-remove-boxes) |
+| [0553-optimal-division](https://github.com/adarshgupta004/solutions-repo/tree/master/0553-optimal-division) |
 | [0560-subarray-sum-equals-k](https://github.com/adarshgupta004/solutions-repo/tree/master/0560-subarray-sum-equals-k) |
 | [0622-design-circular-queue](https://github.com/adarshgupta004/solutions-repo/tree/master/0622-design-circular-queue) |
 | [0630-course-schedule-iii](https://github.com/adarshgupta004/solutions-repo/tree/master/0630-course-schedule-iii) |
@@ -371,6 +372,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0519-random-flip-matrix](https://github.com/adarshgupta004/solutions-repo/tree/master/0519-random-flip-matrix) |
 | [0537-complex-number-multiplication](https://github.com/adarshgupta004/solutions-repo/tree/master/0537-complex-number-multiplication) |
 | [0539-minimum-time-difference](https://github.com/adarshgupta004/solutions-repo/tree/master/0539-minimum-time-difference) |
+| [0553-optimal-division](https://github.com/adarshgupta004/solutions-repo/tree/master/0553-optimal-division) |
 | [0679-24-game](https://github.com/adarshgupta004/solutions-repo/tree/master/0679-24-game) |
 | [0779-k-th-symbol-in-grammar](https://github.com/adarshgupta004/solutions-repo/tree/master/0779-k-th-symbol-in-grammar) |
 | [0781-rabbits-in-forest](https://github.com/adarshgupta004/solutions-repo/tree/master/0781-rabbits-in-forest) |
@@ -1172,6 +1174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0518-coin-change-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0518-coin-change-ii) |
 | [0542-01-matrix](https://github.com/adarshgupta004/solutions-repo/tree/master/0542-01-matrix) |
 | [0546-remove-boxes](https://github.com/adarshgupta004/solutions-repo/tree/master/0546-remove-boxes) |
+| [0553-optimal-division](https://github.com/adarshgupta004/solutions-repo/tree/master/0553-optimal-division) |
 | [0638-shopping-offers](https://github.com/adarshgupta004/solutions-repo/tree/master/0638-shopping-offers) |
 | [0639-decode-ways-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0639-decode-ways-ii) |
 | [0673-number-of-longest-increasing-subsequence](https://github.com/adarshgupta004/solutions-repo/tree/master/0673-number-of-longest-increasing-subsequence) |
