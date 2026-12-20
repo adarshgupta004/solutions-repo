@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1822-sign-of-the-product-of-an-array](https://github.com/adarshgupta004/solutions-repo/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/adarshgupta004/solutions-repo/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1833-maximum-ice-cream-bars](https://github.com/adarshgupta004/solutions-repo/tree/master/1833-maximum-ice-cream-bars) |
+| [1872-stone-game-viii](https://github.com/adarshgupta004/solutions-repo/tree/master/1872-stone-game-viii) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/adarshgupta004/solutions-repo/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/adarshgupta004/solutions-repo/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/adarshgupta004/solutions-repo/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1808-maximize-number-of-nice-divisors](https://github.com/adarshgupta004/solutions-repo/tree/master/1808-maximize-number-of-nice-divisors) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/adarshgupta004/solutions-repo/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/adarshgupta004/solutions-repo/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1872-stone-game-viii](https://github.com/adarshgupta004/solutions-repo/tree/master/1872-stone-game-viii) |
 | [1922-count-good-numbers](https://github.com/adarshgupta004/solutions-repo/tree/master/1922-count-good-numbers) |
 | [1969-minimum-non-zero-product-of-the-array-elements](https://github.com/adarshgupta004/solutions-repo/tree/master/1969-minimum-non-zero-product-of-the-array-elements) |
 | [2029-stone-game-ix](https://github.com/adarshgupta004/solutions-repo/tree/master/2029-stone-game-ix) |
@@ -721,6 +723,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1124-longest-well-performing-interval](https://github.com/adarshgupta004/solutions-repo/tree/master/1124-longest-well-performing-interval) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adarshgupta004/solutions-repo/tree/master/1352-product-of-the-last-k-numbers) |
 | [1687-delivering-boxes-from-storage-to-ports](https://github.com/adarshgupta004/solutions-repo/tree/master/1687-delivering-boxes-from-storage-to-ports) |
+| [1872-stone-game-viii](https://github.com/adarshgupta004/solutions-repo/tree/master/1872-stone-game-viii) |
 | [3364-minimum-positive-sum-subarray](https://github.com/adarshgupta004/solutions-repo/tree/master/3364-minimum-positive-sum-subarray) |
 | [3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element](https://github.com/adarshgupta004/solutions-repo/tree/master/3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adarshgupta004/solutions-repo/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -1181,6 +1184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1687-delivering-boxes-from-storage-to-ports](https://github.com/adarshgupta004/solutions-repo/tree/master/1687-delivering-boxes-from-storage-to-ports) |
 | [1690-stone-game-vii](https://github.com/adarshgupta004/solutions-repo/tree/master/1690-stone-game-vii) |
 | [1755-closest-subsequence-sum](https://github.com/adarshgupta004/solutions-repo/tree/master/1755-closest-subsequence-sum) |
+| [1872-stone-game-viii](https://github.com/adarshgupta004/solutions-repo/tree/master/1872-stone-game-viii) |
 | [1987-number-of-unique-good-subsequences](https://github.com/adarshgupta004/solutions-repo/tree/master/1987-number-of-unique-good-subsequences) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/adarshgupta004/solutions-repo/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adarshgupta004/solutions-repo/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -1759,6 +1763,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/adarshgupta004/solutions-repo/tree/master/1510-stone-game-iv) |
 | [1686-stone-game-vi](https://github.com/adarshgupta004/solutions-repo/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/adarshgupta004/solutions-repo/tree/master/1690-stone-game-vii) |
+| [1872-stone-game-viii](https://github.com/adarshgupta004/solutions-repo/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/adarshgupta004/solutions-repo/tree/master/2029-stone-game-ix) |
 ## Game Theory
 |  |
@@ -1770,6 +1775,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/adarshgupta004/solutions-repo/tree/master/1510-stone-game-iv) |
 | [1686-stone-game-vi](https://github.com/adarshgupta004/solutions-repo/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/adarshgupta004/solutions-repo/tree/master/1690-stone-game-vii) |
+| [1872-stone-game-viii](https://github.com/adarshgupta004/solutions-repo/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/adarshgupta004/solutions-repo/tree/master/2029-stone-game-ix) |
 ## Eulerian Circuit
 |  |
@@ -1794,6 +1800,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1510-stone-game-iv](https://github.com/adarshgupta004/solutions-repo/tree/master/1510-stone-game-iv) |
 | [1686-stone-game-vi](https://github.com/adarshgupta004/solutions-repo/tree/master/1686-stone-game-vi) |
 | [1690-stone-game-vii](https://github.com/adarshgupta004/solutions-repo/tree/master/1690-stone-game-vii) |
+| [1872-stone-game-viii](https://github.com/adarshgupta004/solutions-repo/tree/master/1872-stone-game-viii) |
 | [2029-stone-game-ix](https://github.com/adarshgupta004/solutions-repo/tree/master/2029-stone-game-ix) |
 ## Counting Sort
 |  |
