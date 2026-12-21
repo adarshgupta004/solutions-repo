@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0472-concatenated-words](https://github.com/adarshgupta004/solutions-repo/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/adarshgupta004/solutions-repo/tree/master/0473-matchsticks-to-square) |
+| [0477-total-hamming-distance](https://github.com/adarshgupta004/solutions-repo/tree/master/0477-total-hamming-distance) |
 | [0485-max-consecutive-ones](https://github.com/adarshgupta004/solutions-repo/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/adarshgupta004/solutions-repo/tree/master/0494-target-sum) |
 | [0498-diagonal-traverse](https://github.com/adarshgupta004/solutions-repo/tree/master/0498-diagonal-traverse) |
@@ -369,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0445-add-two-numbers-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0445-add-two-numbers-ii) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/adarshgupta004/solutions-repo/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0477-total-hamming-distance](https://github.com/adarshgupta004/solutions-repo/tree/master/0477-total-hamming-distance) |
 | [0509-fibonacci-number](https://github.com/adarshgupta004/solutions-repo/tree/master/0509-fibonacci-number) |
 | [0519-random-flip-matrix](https://github.com/adarshgupta004/solutions-repo/tree/master/0519-random-flip-matrix) |
 | [0537-complex-number-multiplication](https://github.com/adarshgupta004/solutions-repo/tree/master/0537-complex-number-multiplication) |
@@ -586,6 +588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/adarshgupta004/solutions-repo/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/adarshgupta004/solutions-repo/tree/master/0389-find-the-difference) |
 | [0473-matchsticks-to-square](https://github.com/adarshgupta004/solutions-repo/tree/master/0473-matchsticks-to-square) |
+| [0477-total-hamming-distance](https://github.com/adarshgupta004/solutions-repo/tree/master/0477-total-hamming-distance) |
 | [0638-shopping-offers](https://github.com/adarshgupta004/solutions-repo/tree/master/0638-shopping-offers) |
 | [0779-k-th-symbol-in-grammar](https://github.com/adarshgupta004/solutions-repo/tree/master/0779-k-th-symbol-in-grammar) |
 | [0805-split-array-with-same-average](https://github.com/adarshgupta004/solutions-repo/tree/master/0805-split-array-with-same-average) |
