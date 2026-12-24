@@ -204,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1726-tuple-with-same-product](https://github.com/adarshgupta004/solutions-repo/tree/master/1726-tuple-with-same-product) |
 | [1755-closest-subsequence-sum](https://github.com/adarshgupta004/solutions-repo/tree/master/1755-closest-subsequence-sum) |
 | [1776-car-fleet-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/1776-car-fleet-ii) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/adarshgupta004/solutions-repo/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/adarshgupta004/solutions-repo/tree/master/1822-sign-of-the-product-of-an-array) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/adarshgupta004/solutions-repo/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1833-maximum-ice-cream-bars](https://github.com/adarshgupta004/solutions-repo/tree/master/1833-maximum-ice-cream-bars) |
@@ -313,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/adarshgupta004/solutions-repo/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1539-kth-missing-positive-number](https://github.com/adarshgupta004/solutions-repo/tree/master/1539-kth-missing-positive-number) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/adarshgupta004/solutions-repo/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/adarshgupta004/solutions-repo/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/adarshgupta004/solutions-repo/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/adarshgupta004/solutions-repo/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2179-count-good-triplets-in-an-array](https://github.com/adarshgupta004/solutions-repo/tree/master/2179-count-good-triplets-in-an-array) |
@@ -584,6 +586,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/adarshgupta004/solutions-repo/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [1755-closest-subsequence-sum](https://github.com/adarshgupta004/solutions-repo/tree/master/1755-closest-subsequence-sum) |
 | [1768-merge-strings-alternately](https://github.com/adarshgupta004/solutions-repo/tree/master/1768-merge-strings-alternately) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/adarshgupta004/solutions-repo/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/adarshgupta004/solutions-repo/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/adarshgupta004/solutions-repo/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [3884-first-matching-character-from-both-ends](https://github.com/adarshgupta004/solutions-repo/tree/master/3884-first-matching-character-from-both-ends) |
@@ -948,6 +951,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/adarshgupta004/solutions-repo/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/adarshgupta004/solutions-repo/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1776-car-fleet-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/1776-car-fleet-ii) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/adarshgupta004/solutions-repo/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [2104-sum-of-subarray-ranges](https://github.com/adarshgupta004/solutions-repo/tree/master/2104-sum-of-subarray-ranges) |
 | [2487-remove-nodes-from-linked-list](https://github.com/adarshgupta004/solutions-repo/tree/master/2487-remove-nodes-from-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/adarshgupta004/solutions-repo/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -968,6 +972,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1019-next-greater-node-in-linked-list](https://github.com/adarshgupta004/solutions-repo/tree/master/1019-next-greater-node-in-linked-list) |
 | [1124-longest-well-performing-interval](https://github.com/adarshgupta004/solutions-repo/tree/master/1124-longest-well-performing-interval) |
 | [1776-car-fleet-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/1776-car-fleet-ii) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/adarshgupta004/solutions-repo/tree/master/1793-maximum-score-of-a-good-subarray) |
 | [2104-sum-of-subarray-ranges](https://github.com/adarshgupta004/solutions-repo/tree/master/2104-sum-of-subarray-ranges) |
 | [2487-remove-nodes-from-linked-list](https://github.com/adarshgupta004/solutions-repo/tree/master/2487-remove-nodes-from-linked-list) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/adarshgupta004/solutions-repo/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -1772,6 +1777,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0654-maximum-binary-tree](https://github.com/adarshgupta004/solutions-repo/tree/master/0654-maximum-binary-tree) |
+| [1793-maximum-score-of-a-good-subarray](https://github.com/adarshgupta004/solutions-repo/tree/master/1793-maximum-score-of-a-good-subarray) |
 ## Lyndon Factorization
 |  |
 | ------- |
