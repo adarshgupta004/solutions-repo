@@ -363,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/adarshgupta004/solutions-repo/tree/master/0268-missing-number) |
 | [0279-perfect-squares](https://github.com/adarshgupta004/solutions-repo/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/adarshgupta004/solutions-repo/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/adarshgupta004/solutions-repo/tree/master/0343-integer-break) |
 | [0357-count-numbers-with-unique-digits](https://github.com/adarshgupta004/solutions-repo/tree/master/0357-count-numbers-with-unique-digits) |
 | [0367-valid-perfect-square](https://github.com/adarshgupta004/solutions-repo/tree/master/0367-valid-perfect-square) |
@@ -1908,4 +1909,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0398-random-pick-index](https://github.com/adarshgupta004/solutions-repo/tree/master/0398-random-pick-index) |
 | [0519-random-flip-matrix](https://github.com/adarshgupta004/solutions-repo/tree/master/0519-random-flip-matrix) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/adarshgupta004/solutions-repo/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
