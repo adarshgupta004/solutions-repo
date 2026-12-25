@@ -384,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0537-complex-number-multiplication](https://github.com/adarshgupta004/solutions-repo/tree/master/0537-complex-number-multiplication) |
 | [0539-minimum-time-difference](https://github.com/adarshgupta004/solutions-repo/tree/master/0539-minimum-time-difference) |
 | [0553-optimal-division](https://github.com/adarshgupta004/solutions-repo/tree/master/0553-optimal-division) |
+| [0672-bulb-switcher-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0672-bulb-switcher-ii) |
 | [0679-24-game](https://github.com/adarshgupta004/solutions-repo/tree/master/0679-24-game) |
 | [0779-k-th-symbol-in-grammar](https://github.com/adarshgupta004/solutions-repo/tree/master/0779-k-th-symbol-in-grammar) |
 | [0781-rabbits-in-forest](https://github.com/adarshgupta004/solutions-repo/tree/master/0781-rabbits-in-forest) |
@@ -603,6 +604,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0473-matchsticks-to-square](https://github.com/adarshgupta004/solutions-repo/tree/master/0473-matchsticks-to-square) |
 | [0477-total-hamming-distance](https://github.com/adarshgupta004/solutions-repo/tree/master/0477-total-hamming-distance) |
 | [0638-shopping-offers](https://github.com/adarshgupta004/solutions-repo/tree/master/0638-shopping-offers) |
+| [0672-bulb-switcher-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0672-bulb-switcher-ii) |
 | [0779-k-th-symbol-in-grammar](https://github.com/adarshgupta004/solutions-repo/tree/master/0779-k-th-symbol-in-grammar) |
 | [0805-split-array-with-same-average](https://github.com/adarshgupta004/solutions-repo/tree/master/0805-split-array-with-same-average) |
 | [0832-flipping-an-image](https://github.com/adarshgupta004/solutions-repo/tree/master/0832-flipping-an-image) |
@@ -1324,6 +1326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/adarshgupta004/solutions-repo/tree/master/0472-concatenated-words) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/adarshgupta004/solutions-repo/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/adarshgupta004/solutions-repo/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/adarshgupta004/solutions-repo/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/adarshgupta004/solutions-repo/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/adarshgupta004/solutions-repo/tree/master/0721-accounts-merge) |
@@ -1461,6 +1464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0407-trapping-rain-water-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0407-trapping-rain-water-ii) |
 | [0488-zuma-game](https://github.com/adarshgupta004/solutions-repo/tree/master/0488-zuma-game) |
 | [0542-01-matrix](https://github.com/adarshgupta004/solutions-repo/tree/master/0542-01-matrix) |
+| [0672-bulb-switcher-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/adarshgupta004/solutions-repo/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/adarshgupta004/solutions-repo/tree/master/0695-max-area-of-island) |
 | [0721-accounts-merge](https://github.com/adarshgupta004/solutions-repo/tree/master/0721-accounts-merge) |
