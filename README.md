@@ -268,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3826-minimum-partition-score](https://github.com/adarshgupta004/solutions-repo/tree/master/3826-minimum-partition-score) |
 | [3842-toggle-light-bulbs](https://github.com/adarshgupta004/solutions-repo/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/adarshgupta004/solutions-repo/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+| [3875-construct-uniform-parity-array-i](https://github.com/adarshgupta004/solutions-repo/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/adarshgupta004/solutions-repo/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/adarshgupta004/solutions-repo/tree/master/3886-sum-of-sortable-integers) |
 | [3934-smallest-unique-subarray](https://github.com/adarshgupta004/solutions-repo/tree/master/3934-smallest-unique-subarray) |
@@ -437,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/adarshgupta004/solutions-repo/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3782-last-remaining-integer-after-alternating-deletion-operations](https://github.com/adarshgupta004/solutions-repo/tree/master/3782-last-remaining-integer-after-alternating-deletion-operations) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/adarshgupta004/solutions-repo/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3875-construct-uniform-parity-array-i](https://github.com/adarshgupta004/solutions-repo/tree/master/3875-construct-uniform-parity-array-i) |
 | [3886-sum-of-sortable-integers](https://github.com/adarshgupta004/solutions-repo/tree/master/3886-sum-of-sortable-integers) |
 ## Divide and Conquer
 |  |
