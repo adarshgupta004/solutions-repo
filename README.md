@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0518-coin-change-ii) |
 | [0525-contiguous-array](https://github.com/adarshgupta004/solutions-repo/tree/master/0525-contiguous-array) |
+| [0529-minesweeper](https://github.com/adarshgupta004/solutions-repo/tree/master/0529-minesweeper) |
 | [0539-minimum-time-difference](https://github.com/adarshgupta004/solutions-repo/tree/master/0539-minimum-time-difference) |
 | [0540-single-element-in-a-sorted-array](https://github.com/adarshgupta004/solutions-repo/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/adarshgupta004/solutions-repo/tree/master/0542-01-matrix) |
@@ -1037,6 +1038,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0407-trapping-rain-water-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0407-trapping-rain-water-ii) |
 | [0419-battleships-in-a-board](https://github.com/adarshgupta004/solutions-repo/tree/master/0419-battleships-in-a-board) |
 | [0498-diagonal-traverse](https://github.com/adarshgupta004/solutions-repo/tree/master/0498-diagonal-traverse) |
+| [0529-minesweeper](https://github.com/adarshgupta004/solutions-repo/tree/master/0529-minesweeper) |
 | [0542-01-matrix](https://github.com/adarshgupta004/solutions-repo/tree/master/0542-01-matrix) |
 | [0661-image-smoother](https://github.com/adarshgupta004/solutions-repo/tree/master/0661-image-smoother) |
 | [0695-max-area-of-island](https://github.com/adarshgupta004/solutions-repo/tree/master/0695-max-area-of-island) |
@@ -1363,6 +1365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0437-path-sum-iii](https://github.com/adarshgupta004/solutions-repo/tree/master/0437-path-sum-iii) |
 | [0472-concatenated-words](https://github.com/adarshgupta004/solutions-repo/tree/master/0472-concatenated-words) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/adarshgupta004/solutions-repo/tree/master/0501-find-mode-in-binary-search-tree) |
+| [0529-minesweeper](https://github.com/adarshgupta004/solutions-repo/tree/master/0529-minesweeper) |
 | [0543-diameter-of-binary-tree](https://github.com/adarshgupta004/solutions-repo/tree/master/0543-diameter-of-binary-tree) |
 | [0672-bulb-switcher-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/adarshgupta004/solutions-repo/tree/master/0684-redundant-connection) |
@@ -1503,6 +1506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/adarshgupta004/solutions-repo/tree/master/0322-coin-change) |
 | [0407-trapping-rain-water-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0407-trapping-rain-water-ii) |
 | [0488-zuma-game](https://github.com/adarshgupta004/solutions-repo/tree/master/0488-zuma-game) |
+| [0529-minesweeper](https://github.com/adarshgupta004/solutions-repo/tree/master/0529-minesweeper) |
 | [0542-01-matrix](https://github.com/adarshgupta004/solutions-repo/tree/master/0542-01-matrix) |
 | [0672-bulb-switcher-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/adarshgupta004/solutions-repo/tree/master/0684-redundant-connection) |
