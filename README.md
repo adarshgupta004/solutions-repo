@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0518-coin-change-ii) |
 | [0525-contiguous-array](https://github.com/adarshgupta004/solutions-repo/tree/master/0525-contiguous-array) |
+| [0526-beautiful-arrangement](https://github.com/adarshgupta004/solutions-repo/tree/master/0526-beautiful-arrangement) |
 | [0529-minesweeper](https://github.com/adarshgupta004/solutions-repo/tree/master/0529-minesweeper) |
 | [0539-minimum-time-difference](https://github.com/adarshgupta004/solutions-repo/tree/master/0539-minimum-time-difference) |
 | [0540-single-element-in-a-sorted-array](https://github.com/adarshgupta004/solutions-repo/tree/master/0540-single-element-in-a-sorted-array) |
@@ -621,6 +622,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/adarshgupta004/solutions-repo/tree/master/0389-find-the-difference) |
 | [0473-matchsticks-to-square](https://github.com/adarshgupta004/solutions-repo/tree/master/0473-matchsticks-to-square) |
 | [0477-total-hamming-distance](https://github.com/adarshgupta004/solutions-repo/tree/master/0477-total-hamming-distance) |
+| [0526-beautiful-arrangement](https://github.com/adarshgupta004/solutions-repo/tree/master/0526-beautiful-arrangement) |
 | [0638-shopping-offers](https://github.com/adarshgupta004/solutions-repo/tree/master/0638-shopping-offers) |
 | [0672-bulb-switcher-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0672-bulb-switcher-ii) |
 | [0779-k-th-symbol-in-grammar](https://github.com/adarshgupta004/solutions-repo/tree/master/0779-k-th-symbol-in-grammar) |
@@ -1180,6 +1182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0357-count-numbers-with-unique-digits](https://github.com/adarshgupta004/solutions-repo/tree/master/0357-count-numbers-with-unique-digits) |
 | [0473-matchsticks-to-square](https://github.com/adarshgupta004/solutions-repo/tree/master/0473-matchsticks-to-square) |
 | [0494-target-sum](https://github.com/adarshgupta004/solutions-repo/tree/master/0494-target-sum) |
+| [0526-beautiful-arrangement](https://github.com/adarshgupta004/solutions-repo/tree/master/0526-beautiful-arrangement) |
 | [0638-shopping-offers](https://github.com/adarshgupta004/solutions-repo/tree/master/0638-shopping-offers) |
 | [0679-24-game](https://github.com/adarshgupta004/solutions-repo/tree/master/0679-24-game) |
 | [0773-sliding-puzzle](https://github.com/adarshgupta004/solutions-repo/tree/master/0773-sliding-puzzle) |
@@ -1257,6 +1260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/adarshgupta004/solutions-repo/tree/master/0509-fibonacci-number) |
 | [0516-longest-palindromic-subsequence](https://github.com/adarshgupta004/solutions-repo/tree/master/0516-longest-palindromic-subsequence) |
 | [0518-coin-change-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0518-coin-change-ii) |
+| [0526-beautiful-arrangement](https://github.com/adarshgupta004/solutions-repo/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/adarshgupta004/solutions-repo/tree/master/0542-01-matrix) |
 | [0546-remove-boxes](https://github.com/adarshgupta004/solutions-repo/tree/master/0546-remove-boxes) |
 | [0553-optimal-division](https://github.com/adarshgupta004/solutions-repo/tree/master/0553-optimal-division) |
@@ -1319,6 +1323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0473-matchsticks-to-square](https://github.com/adarshgupta004/solutions-repo/tree/master/0473-matchsticks-to-square) |
+| [0526-beautiful-arrangement](https://github.com/adarshgupta004/solutions-repo/tree/master/0526-beautiful-arrangement) |
 | [0638-shopping-offers](https://github.com/adarshgupta004/solutions-repo/tree/master/0638-shopping-offers) |
 | [0805-split-array-with-same-average](https://github.com/adarshgupta004/solutions-repo/tree/master/0805-split-array-with-same-average) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/adarshgupta004/solutions-repo/tree/master/1255-maximum-score-words-formed-by-letters) |
