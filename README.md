@@ -238,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2398-maximum-number-of-robots-within-budget](https://github.com/adarshgupta004/solutions-repo/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/adarshgupta004/solutions-repo/tree/master/2444-count-subarrays-with-fixed-bounds) |
+| [2528-maximize-the-minimum-powered-city](https://github.com/adarshgupta004/solutions-repo/tree/master/2528-maximize-the-minimum-powered-city) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/adarshgupta004/solutions-repo/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/adarshgupta004/solutions-repo/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/adarshgupta004/solutions-repo/tree/master/2747-count-zero-request-servers) |
@@ -341,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2223-sum-of-scores-of-built-strings](https://github.com/adarshgupta004/solutions-repo/tree/master/2223-sum-of-scores-of-built-strings) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/adarshgupta004/solutions-repo/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/adarshgupta004/solutions-repo/tree/master/2398-maximum-number-of-robots-within-budget) |
+| [2528-maximize-the-minimum-powered-city](https://github.com/adarshgupta004/solutions-repo/tree/master/2528-maximize-the-minimum-powered-city) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/adarshgupta004/solutions-repo/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3826-minimum-partition-score](https://github.com/adarshgupta004/solutions-repo/tree/master/3826-minimum-partition-score) |
 | [3934-smallest-unique-subarray](https://github.com/adarshgupta004/solutions-repo/tree/master/3934-smallest-unique-subarray) |
@@ -805,6 +807,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1856-maximum-subarray-min-product](https://github.com/adarshgupta004/solutions-repo/tree/master/1856-maximum-subarray-min-product) |
 | [1872-stone-game-viii](https://github.com/adarshgupta004/solutions-repo/tree/master/1872-stone-game-viii) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/adarshgupta004/solutions-repo/tree/master/2398-maximum-number-of-robots-within-budget) |
+| [2528-maximize-the-minimum-powered-city](https://github.com/adarshgupta004/solutions-repo/tree/master/2528-maximize-the-minimum-powered-city) |
 | [3364-minimum-positive-sum-subarray](https://github.com/adarshgupta004/solutions-repo/tree/master/3364-minimum-positive-sum-subarray) |
 | [3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element](https://github.com/adarshgupta004/solutions-repo/tree/master/3410-maximize-subarray-sum-after-removing-all-occurrences-of-one-element) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/adarshgupta004/solutions-repo/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -844,6 +847,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/adarshgupta004/solutions-repo/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/adarshgupta004/solutions-repo/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/adarshgupta004/solutions-repo/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2528-maximize-the-minimum-powered-city](https://github.com/adarshgupta004/solutions-repo/tree/master/2528-maximize-the-minimum-powered-city) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/adarshgupta004/solutions-repo/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/adarshgupta004/solutions-repo/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/adarshgupta004/solutions-repo/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -1227,6 +1231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2156-find-substring-with-given-hash-value](https://github.com/adarshgupta004/solutions-repo/tree/master/2156-find-substring-with-given-hash-value) |
 | [2398-maximum-number-of-robots-within-budget](https://github.com/adarshgupta004/solutions-repo/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/adarshgupta004/solutions-repo/tree/master/2444-count-subarrays-with-fixed-bounds) |
+| [2528-maximize-the-minimum-powered-city](https://github.com/adarshgupta004/solutions-repo/tree/master/2528-maximize-the-minimum-powered-city) |
 | [2747-count-zero-request-servers](https://github.com/adarshgupta004/solutions-repo/tree/master/2747-count-zero-request-servers) |
 | [2762-continuous-subarrays](https://github.com/adarshgupta004/solutions-repo/tree/master/2762-continuous-subarrays) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/adarshgupta004/solutions-repo/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -1715,6 +1720,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2398-maximum-number-of-robots-within-budget](https://github.com/adarshgupta004/solutions-repo/tree/master/2398-maximum-number-of-robots-within-budget) |
 | [2407-longest-increasing-subsequence-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/2407-longest-increasing-subsequence-ii) |
 | [2444-count-subarrays-with-fixed-bounds](https://github.com/adarshgupta004/solutions-repo/tree/master/2444-count-subarrays-with-fixed-bounds) |
+| [2528-maximize-the-minimum-powered-city](https://github.com/adarshgupta004/solutions-repo/tree/master/2528-maximize-the-minimum-powered-city) |
 | [2762-continuous-subarrays](https://github.com/adarshgupta004/solutions-repo/tree/master/2762-continuous-subarrays) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/adarshgupta004/solutions-repo/tree/master/2944-minimum-number-of-coins-for-fruits) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/adarshgupta004/solutions-repo/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
