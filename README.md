@@ -412,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0779-k-th-symbol-in-grammar](https://github.com/adarshgupta004/solutions-repo/tree/master/0779-k-th-symbol-in-grammar) |
 | [0781-rabbits-in-forest](https://github.com/adarshgupta004/solutions-repo/tree/master/0781-rabbits-in-forest) |
 | [0805-split-array-with-same-average](https://github.com/adarshgupta004/solutions-repo/tree/master/0805-split-array-with-same-average) |
+| [0858-mirror-reflection](https://github.com/adarshgupta004/solutions-repo/tree/master/0858-mirror-reflection) |
 | [0877-stone-game](https://github.com/adarshgupta004/solutions-repo/tree/master/0877-stone-game) |
 | [0906-super-palindromes](https://github.com/adarshgupta004/solutions-repo/tree/master/0906-super-palindromes) |
 | [0913-cat-and-mouse](https://github.com/adarshgupta004/solutions-repo/tree/master/0913-cat-and-mouse) |
@@ -1457,6 +1458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/adarshgupta004/solutions-repo/tree/master/0204-count-primes) |
+| [0858-mirror-reflection](https://github.com/adarshgupta004/solutions-repo/tree/master/0858-mirror-reflection) |
 | [1201-ugly-number-iii](https://github.com/adarshgupta004/solutions-repo/tree/master/1201-ugly-number-iii) |
 | [1808-maximize-number-of-nice-divisors](https://github.com/adarshgupta004/solutions-repo/tree/master/1808-maximize-number-of-nice-divisors) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/adarshgupta004/solutions-repo/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -1819,6 +1821,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/adarshgupta004/solutions-repo/tree/master/0149-max-points-on-a-line) |
 | [0223-rectangle-area](https://github.com/adarshgupta004/solutions-repo/tree/master/0223-rectangle-area) |
+| [0858-mirror-reflection](https://github.com/adarshgupta004/solutions-repo/tree/master/0858-mirror-reflection) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/adarshgupta004/solutions-repo/tree/master/1232-check-if-it-is-a-straight-line) |
 ## Euclidean Algorithm
 |  |
@@ -1829,6 +1832,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/adarshgupta004/solutions-repo/tree/master/0149-max-points-on-a-line) |
+| [0858-mirror-reflection](https://github.com/adarshgupta004/solutions-repo/tree/master/0858-mirror-reflection) |
 | [1201-ugly-number-iii](https://github.com/adarshgupta004/solutions-repo/tree/master/1201-ugly-number-iii) |
 ## Longest Common Subsequence
 |  |
@@ -1994,6 +1998,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Least Common Multiple
 |  |
 | ------- |
+| [0858-mirror-reflection](https://github.com/adarshgupta004/solutions-repo/tree/master/0858-mirror-reflection) |
 | [1201-ugly-number-iii](https://github.com/adarshgupta004/solutions-repo/tree/master/1201-ugly-number-iii) |
 ## Inclusion-Exclusion Principle
 |  |
