@@ -640,6 +640,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0638-shopping-offers](https://github.com/adarshgupta004/solutions-repo/tree/master/0638-shopping-offers) |
 | [0672-bulb-switcher-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0672-bulb-switcher-ii) |
 | [0779-k-th-symbol-in-grammar](https://github.com/adarshgupta004/solutions-repo/tree/master/0779-k-th-symbol-in-grammar) |
+| [0784-letter-case-permutation](https://github.com/adarshgupta004/solutions-repo/tree/master/0784-letter-case-permutation) |
 | [0805-split-array-with-same-average](https://github.com/adarshgupta004/solutions-repo/tree/master/0805-split-array-with-same-average) |
 | [0832-flipping-an-image](https://github.com/adarshgupta004/solutions-repo/tree/master/0832-flipping-an-image) |
 | [0868-binary-gap](https://github.com/adarshgupta004/solutions-repo/tree/master/0868-binary-gap) |
@@ -916,6 +917,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0726-number-of-atoms](https://github.com/adarshgupta004/solutions-repo/tree/master/0726-number-of-atoms) |
 | [0753-cracking-the-safe](https://github.com/adarshgupta004/solutions-repo/tree/master/0753-cracking-the-safe) |
 | [0763-partition-labels](https://github.com/adarshgupta004/solutions-repo/tree/master/0763-partition-labels) |
+| [0784-letter-case-permutation](https://github.com/adarshgupta004/solutions-repo/tree/master/0784-letter-case-permutation) |
 | [0819-most-common-word](https://github.com/adarshgupta004/solutions-repo/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/adarshgupta004/solutions-repo/tree/master/0821-shortest-distance-to-a-character) |
 | [0848-shifting-letters](https://github.com/adarshgupta004/solutions-repo/tree/master/0848-shifting-letters) |
@@ -1209,6 +1211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0638-shopping-offers](https://github.com/adarshgupta004/solutions-repo/tree/master/0638-shopping-offers) |
 | [0679-24-game](https://github.com/adarshgupta004/solutions-repo/tree/master/0679-24-game) |
 | [0773-sliding-puzzle](https://github.com/adarshgupta004/solutions-repo/tree/master/0773-sliding-puzzle) |
+| [0784-letter-case-permutation](https://github.com/adarshgupta004/solutions-repo/tree/master/0784-letter-case-permutation) |
 | [1096-brace-expansion-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/1096-brace-expansion-ii) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/adarshgupta004/solutions-repo/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1655-distribute-repeating-integers](https://github.com/adarshgupta004/solutions-repo/tree/master/1655-distribute-repeating-integers) |
