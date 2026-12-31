@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0472-concatenated-words](https://github.com/adarshgupta004/solutions-repo/tree/master/0472-concatenated-words) |
 | [0473-matchsticks-to-square](https://github.com/adarshgupta004/solutions-repo/tree/master/0473-matchsticks-to-square) |
 | [0477-total-hamming-distance](https://github.com/adarshgupta004/solutions-repo/tree/master/0477-total-hamming-distance) |
+| [0480-sliding-window-median](https://github.com/adarshgupta004/solutions-repo/tree/master/0480-sliding-window-median) |
 | [0485-max-consecutive-ones](https://github.com/adarshgupta004/solutions-repo/tree/master/0485-max-consecutive-ones) |
 | [0494-target-sum](https://github.com/adarshgupta004/solutions-repo/tree/master/0494-target-sum) |
 | [0498-diagonal-traverse](https://github.com/adarshgupta004/solutions-repo/tree/master/0498-diagonal-traverse) |
@@ -557,6 +558,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/adarshgupta004/solutions-repo/tree/master/0347-top-k-frequent-elements) |
 | [0407-trapping-rain-water-ii](https://github.com/adarshgupta004/solutions-repo/tree/master/0407-trapping-rain-water-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/adarshgupta004/solutions-repo/tree/master/0451-sort-characters-by-frequency) |
+| [0480-sliding-window-median](https://github.com/adarshgupta004/solutions-repo/tree/master/0480-sliding-window-median) |
 | [0630-course-schedule-iii](https://github.com/adarshgupta004/solutions-repo/tree/master/0630-course-schedule-iii) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/adarshgupta004/solutions-repo/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/adarshgupta004/solutions-repo/tree/master/0659-split-array-into-consecutive-subsequences) |
@@ -701,6 +703,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/adarshgupta004/solutions-repo/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0451-sort-characters-by-frequency](https://github.com/adarshgupta004/solutions-repo/tree/master/0451-sort-characters-by-frequency) |
 | [0460-lfu-cache](https://github.com/adarshgupta004/solutions-repo/tree/master/0460-lfu-cache) |
+| [0480-sliding-window-median](https://github.com/adarshgupta004/solutions-repo/tree/master/0480-sliding-window-median) |
 | [0519-random-flip-matrix](https://github.com/adarshgupta004/solutions-repo/tree/master/0519-random-flip-matrix) |
 | [0525-contiguous-array](https://github.com/adarshgupta004/solutions-repo/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/adarshgupta004/solutions-repo/tree/master/0560-subarray-sum-equals-k) |
@@ -1235,6 +1238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/adarshgupta004/solutions-repo/tree/master/0239-sliding-window-maximum) |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/adarshgupta004/solutions-repo/tree/master/0395-longest-substring-with-at-least-k-repeating-characters) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/adarshgupta004/solutions-repo/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0480-sliding-window-median](https://github.com/adarshgupta004/solutions-repo/tree/master/0480-sliding-window-median) |
 | [0567-permutation-in-string](https://github.com/adarshgupta004/solutions-repo/tree/master/0567-permutation-in-string) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/adarshgupta004/solutions-repo/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/adarshgupta004/solutions-repo/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
@@ -2080,4 +2084,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0773-sliding-puzzle](https://github.com/adarshgupta004/solutions-repo/tree/master/0773-sliding-puzzle) |
+## Treap
+|  |
+| ------- |
+| [0480-sliding-window-median](https://github.com/adarshgupta004/solutions-repo/tree/master/0480-sliding-window-median) |
 <!---LeetCode Topics End-->
